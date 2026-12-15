@@ -1,26 +1,26 @@
-# Александр
+# Александр Черемисов
 
-Начинающий Python-разработчик и QA-тестировщик. Учусь самостоятельно: Python, pytest, Git и GitHub Actions, основы тестирования API. Цель — удалённая работа на технических навыках.
+Junior QA. Пишу тесты на pytest, проверяю API в Postman, разбираю запросы в DevTools, оформляю дефекты в YouTrack. Ищу работу или стажировку — удалённо или с переездом.
 
 ## Проекты
 
-- **[python-order-manager](https://github.com/AllChe10/python-order-manager)** — консольный менеджер заказов: ООП, сохранение в JSON, тесты на pytest, CI.
-- **[api-testing](https://github.com/AllChe10/api-testing)** — тестирование REST API: моки, параметризация, интеграционный тест, отчёт о покрытии, CI.
-- **[website_parser](https://github.com/AllChe10/website_parser)** — парсер каталога книг: requests, BeautifulSoup, выгрузка в CSV, повторы при сетевых ошибках, тесты, баг-репорты ручного тестирования.
+- **[api-testing](https://github.com/AllChe10/api-testing)** — клиент REST API и тесты к нему: 5 unit + 1 integration, покрытие `api_client.py` 100%, коллекция Postman на 3 запроса и 7 проверок. В GitHub Actions две job: pytest и прогон коллекции.
+- **[python-order-manager](https://github.com/AllChe10/python-order-manager)** — консольный менеджер заказов: ООП, JSON, 60 тестов, CI.
+- **[website_parser](https://github.com/AllChe10/website_parser)** — парсер каталога Books to Scrape: requests, BeautifulSoup, CSV, 23 теста. Ручные проверки — чек-лист и два баг-репорта.
 
-## Стек
+## Навыки
 
-Python · pytest · requests · BeautifulSoup · Postman · DevTools · SQL (SQLite) · Git · GitHub Actions
+Python · pytest · requests · Postman · DevTools · SQL (SQLite) · Git · GitHub Actions · YouTrack
 
-## Сейчас
+## Что проверял
 
-- Пишу тесты сам, а не только читаю готовые.
-- Проверяю API в Postman: коллекция с проверками ответов и прогон через CLI.
-- Разбираю сетевые запросы в DevTools: Network и Console, статусы, Mixed Content.
-- Отрабатываю SQL на SQLite: выборки, агрегаты, JOIN.
-- Разбираю ООП: наследование, переопределение, полиморфизм.
-- Оформляю найденные дефекты как баг-репорты — первый лежит в website_parser.
+- API: статусы, тело ответа, ошибки, таймауты; unit-тесты с моками и integration.
+- Веб: Network и Console, коды и заголовки, Mixed Content; формы, GET и POST.
+- Дефекты: [BUG-001](https://github.com/AllChe10/website_parser/blob/main/bugs/BUG-001-mixed-content-jquery.md) и [BUG-002](https://github.com/AllChe10/website_parser/blob/main/bugs/BUG-002-add-to-basket-button.md), заведены в YouTrack как [BTS-3](https://allche.youtrack.cloud/issue/BTS-3) и [BTS-2](https://allche.youtrack.cloud/issue/BTS-2).
+- CI: pytest и Postman-коллекция в GitHub Actions, отчёт артефактом.
 
 ## Контакты
 
 - GitHub: [@AllChe10](https://github.com/AllChe10)
+- Telegram: [@Alexchere](https://t.me/Alexchere)
+- Email: sasha.cheremisov79@gmail.com
