@@ -4,7 +4,7 @@ Junior QA. Пишу тесты на pytest и Playwright, проверяю API �
 
 ## Проекты
 
-- **[api-testing](https://github.com/AllChe10/api-testing)** — клиент REST API и тесты к нему: 5 unit + 1 integration, покрытие `api_client.py` 100%, коллекция Postman на 3 запроса и 7 проверок. В GitHub Actions три job: unit-тесты с покрытием, прогон коллекции и integration-тесты.
+- **[api-testing](https://github.com/AllChe10/api-testing)** — клиент REST API и тесты к нему: 7 unit + 3 integration, покрытие `api_client.py` 100%, коллекция Postman на 3 запроса и 7 проверок. В GitHub Actions три job: unit-тесты с покрытием, прогон коллекции и integration-тесты.
 - **[python-order-manager](https://github.com/AllChe10/python-order-manager)** — консольный менеджер заказов: ООП, JSON, 60 тестов, CI.
 - **[website_parser](https://github.com/AllChe10/website_parser)** — парсер каталога Books to Scrape и UI-тесты Playwright: requests, BeautifulSoup, CSV, 23 теста парсера и 7 UI-тестов. В GitHub Actions две job; при падении UI-тестов trace и скриншот сохраняются артефактом. Ручные проверки — чек-лист и два баг-репорта.
 
